@@ -20,7 +20,7 @@ script:
     - "--qos"
     - "lonepeak"
     - "--mem"
-    - "10G"
+    - "30G"
   <%- elsif my_queue == "kingspeak" -%>
     - "-N"
     - "1"
@@ -33,7 +33,7 @@ script:
     - "--qos"
     - "kingspeak"
     - "--mem"
-    - "10G"  
+    - "30G"  
   <%- elsif my_queue == "notchpeak-shared-short" -%>
     - "-N"
     - "1"
@@ -46,5 +46,5 @@ script:
     - "--qos"
     - "notchpeak-shared-short"
     - "--mem"
-    - "10G"       
+    - "30G"       
   <%- end -%>
