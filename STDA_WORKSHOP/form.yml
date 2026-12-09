@@ -1,0 +1,27 @@
+---
+title: "STDA WORKSHOP"
+attributes:
+  interface:
+    widget: select
+    label: Choose interface
+    help: "This defines the interface you want to start (Python Jupyter or R RStudio)."
+    options:
+      - [ "R RStudio", "rstudio" ]
+  cluster: 
+    widget: "select"
+    options:
+      - "lonepeak"
+  bc_num_hours:
+    value: 1
+    min: 1
+    max: 8
+    step: 1
+    help: "Maximum wall time on notchpeak-shared-short is 8 hours."
+  bc_email_on_started:
+    help: "If you do not receive the email, check your [Profile](https://www.chpc.utah.edu/role/user/edit_profile.php) for correct address."
+
+form:
+  - interface
+  - cluster
+  - bc_num_hours
+  - bc_email_on_started

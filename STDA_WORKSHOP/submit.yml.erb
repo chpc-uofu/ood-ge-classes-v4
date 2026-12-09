@@ -1,0 +1,25 @@
+<%-
+  emailcmd = '/uufs/chpc.utah.edu/sys/bin/CHPCEmailLookup.sh ' + ENV["USER"]
+  emailaddr = %x[ #{emailcmd}]
+-%>
+
+batch_connect:
+  template: "basic"
+  conn_params:
+    - csrftoken
+    - interface
+script:
+  email: <%= emailaddr %>
+  native:
+  <%- if /frisco/.match(cluster) == nil -%>
+    - "-N"
+    - "1"
+    - "-n"
+    - 4
+    - "--mem"
+    - "32G"
+    - "-A"
+    - "notchpeak-shared-short"
+    - "-p"
+    - "notchpeak-shared-short"
+  <%- end -%>

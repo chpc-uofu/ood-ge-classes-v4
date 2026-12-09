@@ -1,0 +1,17 @@
+---
+name: STDA Workshop
+category: Classes
+subcategory: DELPHI
+role: batch_connect
+description: |
+  This app will launch an [R] environment in [RStudio] on the [Lonepeak
+  cluster] using four CPU cores and 32Gb of memory for the DELPHI STDA workshop.
+ 
+  [Jupyter Notebook]: https://jupyter.org/
+  [Python]: https://www.python.org/
+  [RStudio]: https://www.rstudio.com/products/rstudio-server/
+  [R]: https://www.r-project.org/
+  [HPC cluster]: https://www.chpc.utah.edu/resources/HPC_Clusters.php
+  [GPU specification]: https://www.chpc.utah.edu/documentation/guides/gpus-accelerators.php#overview
+  [Frisco node]: https://www.chpc.utah.edu/documentation/guides/frisco-nodes.php
+  [Lonepeak cluster]: https://www.chpc.utah.edu/documentation/policies/2.1GeneralHPCClusterPolicies.php#Pol2.1.6
