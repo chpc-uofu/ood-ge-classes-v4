@@ -114,7 +114,7 @@ export RSTUDIO_DATA_HOME=$WORKDIR
   # it's part of the R8 OS installation, module below was built on CentOS 7
   # ml sqlite
 
-  ${RSPATH}rserver \
+  rserver \
     --server-user ${USER} \
     --www-port ${port} \
     --auth-none 0 \
