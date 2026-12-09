@@ -10,7 +10,7 @@ attributes:
   cluster: 
     widget: "select"
     options:
-      - "lonepeak"
+      - "notchpeak"
   bc_num_hours:
     value: 1
     min: 1
