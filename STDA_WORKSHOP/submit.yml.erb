@@ -19,7 +19,9 @@ script:
     - "--mem"
     - "32G"
     - "-A"
-    - "notchpeak-shared-short"
+    - "chpc"
     - "-p"
     - "notchpeak-shared-short"
+    - "--reservation"
+    - "test-reservation"
   <%- end -%>
